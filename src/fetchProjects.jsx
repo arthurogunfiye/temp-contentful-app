@@ -2,9 +2,9 @@ import { createClient } from 'contentful';
 import { useState, useEffect } from 'react';
 
 const client = createClient({
-  space: '4a9fwmfrtnfp',
-  accessToken: 'Uo46gYNfJY8BgsHpVI6ooodWJH2TI1IpV8kfw8fWsn8',
-  environment: 'master'
+  space: import.meta.env.VITE_SPACE_ID,
+  accessToken: import.meta.env.VITE_ACCESS_TOKEN,
+  environment: import.meta.env.VITE_ENVIRONMENT_ID
 });
 
 export const useFetchProjects = () => {
